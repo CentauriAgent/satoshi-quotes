@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --btc-orange: #F7931A;
+  --nostr-purple: #8B5CF6;
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #0D1117;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--btc-orange);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

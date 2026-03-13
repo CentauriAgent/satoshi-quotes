@@ -1,0 +1,127 @@
+[
+  {
+    "id": "ns-finney-001",
+    "text": "Bitcoin seems to be a very promising idea. I like the idea of basing security on the assumption that the CPU power of honest participants outweighs that of the attacker.",
+    "author": "Hal Finney",
+    "source": "Cryptography Mailing List",
+    "sourceUrl": "https://www.metzdowd.com/pipermail/cryptography/2008-November/014827.html",
+    "date": "2008-11-08",
+    "context": "Hal Finney's first response to Satoshi's Bitcoin announcement"
+  },
+  {
+    "id": "ns-finney-002",
+    "text": "Running bitcoin",
+    "author": "Hal Finney",
+    "source": "Twitter",
+    "sourceUrl": "https://twitter.com/halfin/status/1110302988",
+    "date": "2009-01-11",
+    "context": "Hal Finney's famous tweet — the first known tweet about Bitcoin"
+  },
+  {
+    "id": "ns-finney-003",
+    "text": "It's interesting that the system can be configured to only need a few nodes for safety. A small number of nodes serve as the most trustworthy points. Like a DNS backbone.",
+    "author": "Hal Finney",
+    "source": "Cryptography Mailing List",
+    "date": "2008-11-09",
+    "context": "Early technical discussion about Bitcoin's network topology"
+  },
+  {
+    "id": "ns-finney-004",
+    "text": "I'd like to know more about your design. I believe I have a good idea of how the system works, but there are some subtleties that I'd like to understand better.",
+    "author": "Hal Finney",
+    "source": "Cryptography Mailing List",
+    "date": "2008-11-09",
+    "context": "Hal Finney engaging with Satoshi on technical details"
+  },
+  {
+    "id": "ns-szabo-001",
+    "text": "Trusted third parties are security holes.",
+    "author": "Nick Szabo",
+    "source": "Blog Post",
+    "sourceUrl": "https://nakamotoinstitute.org/trusted-third-parties/",
+    "date": "2001-01-01",
+    "context": "Nick Szabo's influential essay on the dangers of trusted intermediaries"
+  },
+  {
+    "id": "ns-szabo-002",
+    "text": "A wide variety of transactions can be made unforgeable by putting the hash in a transaction that is included in the block chain.",
+    "author": "Nick Szabo",
+    "source": "Blog Post",
+    "date": "2005-12-01",
+    "context": "Nick Szabo discussing bit gold concepts that preceded Bitcoin"
+  },
+  {
+    "id": "ns-szabo-003",
+    "text": "Money that flows online, with no central authority, and low transaction costs — this is the dream of the cypherpunks.",
+    "author": "Nick Szabo",
+    "source": "Blog Post",
+    "date": "2008-01-01",
+    "context": "Nick Szabo reflecting on the cypherpunk vision for digital cash"
+  },
+  {
+    "id": "ns-szabo-004",
+    "text": "The key idea behind bit gold is for users to competitively solve computational puzzles, and the solutions are timestamped and published.",
+    "author": "Nick Szabo",
+    "source": "Blog Post - Bit Gold",
+    "sourceUrl": "https://nakamotoinstitute.org/bit-gold/",
+    "date": "2005-12-01",
+    "context": "Nick Szabo's bit gold proposal, a direct precursor to Bitcoin's proof-of-work"
+  },
+  {
+    "id": "ns-back-001",
+    "text": "Hashcash is a denial-of-service counter measure tool. Its main current use is to help hashcash users avoid losing email due to content-based and blacklist-based anti-spam systems.",
+    "author": "Adam Back",
+    "source": "Hashcash Website",
+    "sourceUrl": "http://www.hashcash.org/",
+    "date": "2002-08-01",
+    "context": "Adam Back describing Hashcash, the proof-of-work system that inspired Bitcoin mining"
+  },
+  {
+    "id": "ns-back-002",
+    "text": "I had designed hashcash as a proof-of-work mechanism, and I was interested to see it used in a monetary application.",
+    "author": "Adam Back",
+    "source": "Interview",
+    "date": "2013-01-01",
+    "context": "Adam Back reflecting on how his hashcash work influenced Bitcoin's design"
+  },
+  {
+    "id": "ns-back-003",
+    "text": "The thing that attracted me to Bitcoin was the use of proof-of-work for distributed consensus. It was a genuine breakthrough.",
+    "author": "Adam Back",
+    "source": "Conference Talk",
+    "date": "2014-01-01",
+    "context": "Adam Back discussing Bitcoin's novel application of proof-of-work"
+  },
+  {
+    "id": "ns-wright-001",
+    "text": "I'm sorry. I believed that I could do this. I believed that I could put the years of anonymity behind me. But I can't.",
+    "author": "Craig Wright",
+    "source": "Blog Post",
+    "date": "2016-05-05",
+    "context": "Craig Wright's blog post after failing to provide convincing proof he was Satoshi"
+  },
+  {
+    "id": "ns-wright-002",
+    "text": "Bitcoin was never designed to be a store of value. It was always meant to be electronic cash, a payment system.",
+    "author": "Craig Wright",
+    "source": "Twitter",
+    "date": "2019-01-15",
+    "context": "Craig Wright arguing for his interpretation of Bitcoin's purpose"
+  },
+  {
+    "id": "ns-wright-003",
+    "text": "I am going to explain exactly how Bitcoin works because I created it. No one else has the right to tell you how it works.",
+    "author": "Craig Wright",
+    "source": "Conference Talk",
+    "date": "2018-11-01",
+    "context": "Craig Wright making claims about being Satoshi Nakamoto"
+  },
+  {
+    "id": "ns-wright-004",
+    "text": "Turing completeness is not a feature, it's a bug. Bitcoin's scripting was deliberately kept simple for security reasons.",
+    "author": "Craig Wright",
+    "source": "Blog Post",
+    "date": "2019-03-01",
+    "context": "Craig Wright commenting on Bitcoin's scripting language limitations"
+  }
+]

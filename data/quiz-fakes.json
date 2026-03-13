@@ -1,0 +1,122 @@
+[
+  {
+    "id": "qf-001",
+    "text": "Bitcoin will make central banks obsolete within a decade. The writing is on the wall.",
+    "fakeAuthor": "Max Keiser",
+    "whyFake": "Satoshi never made dramatic predictions with definitive timelines. The real Satoshi used cautious language like 'might,' 'could,' and 'if enough people think the same way.' This quote is too bombastic and certain.",
+    "categories": ["economics", "philosophy"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "qf-002",
+    "text": "I specifically designed Bitcoin's scripting language to be non-Turing-complete because Turing completeness introduces unacceptable security risks in a monetary system.",
+    "fakeAuthor": "Unknown Bitcoiner",
+    "whyFake": "While this reasoning is technically correct and widely accepted, Satoshi never explicitly stated this rationale. Satoshi discussed script extensibility but didn't frame limitations in these academic terms. The language is too formal and retrospective.",
+    "categories": ["technology"],
+    "difficulty": "expert"
+  },
+  {
+    "id": "qf-003",
+    "text": "I'm working from Japan, where I've lived for the past several years. The timezone of my commits should make that obvious.",
+    "fakeAuthor": "Craig Wright",
+    "whyFake": "Satoshi never revealed their location. While people have analyzed commit timestamps and posting patterns, Satoshi scrupulously avoided any biographical details beyond 'The design and coding started in 2007.'",
+    "categories": ["philosophy"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "qf-004",
+    "text": "The Lightning Network is exactly the kind of second-layer solution I envisioned when designing payment channels into Bitcoin's scripting system.",
+    "fakeAuthor": "Crypto Influencer",
+    "whyFake": "The Lightning Network whitepaper wasn't published until 2015, years after Satoshi disappeared. Satoshi never used the term 'Lightning Network' or 'second-layer solution.' Satoshi discussed payment channels abstractly but never endorsed specific future projects.",
+    "categories": ["technology", "scaling"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "qf-005",
+    "text": "Each satoshi — the smallest unit of bitcoin — was named after me, which I find both flattering and slightly embarrassing.",
+    "fakeAuthor": "Unknown Impersonator",
+    "whyFake": "The term 'satoshi' for the smallest unit wasn't coined until 2011, after Satoshi had already left. Satoshi never discussed the naming of bitcoin's smallest unit. The personal, self-referential tone is completely unlike Satoshi's writing.",
+    "categories": ["economics"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "qf-006",
+    "text": "Governments will eventually try to ban Bitcoin, but by then it will be too large and too distributed to stop. That is by design.",
+    "fakeAuthor": "Crypto Influencer",
+    "whyFake": "While Satoshi discussed censorship resistance, they never made confrontational statements about governments 'trying to ban' Bitcoin. Satoshi's real quote about governments was more nuanced: 'we can win a major battle in the arms race.' The adversarial framing here is too aggressive.",
+    "categories": ["philosophy", "privacy"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "qf-007",
+    "text": "I chose the name 'Bitcoin' because it perfectly captures both the digital nature (bit) and the monetary function (coin) of the system.",
+    "fakeAuthor": "Unknown Impersonator",
+    "whyFake": "Satoshi never explained the naming choice. While the etymology seems obvious, Satoshi didn't spend time on branding explanations. The real Satoshi focused on how the system works, not on marketing or naming decisions.",
+    "categories": ["philosophy"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "qf-008",
+    "text": "Bitcoin's energy usage is justified because it replaces the far greater energy consumption of the traditional banking system — millions of branches, ATMs, armored trucks, and data centers.",
+    "fakeAuthor": "Michael Saylor",
+    "whyFake": "This argument is popular in the Bitcoin community today, but Satoshi never made it. Satoshi didn't defend Bitcoin's energy use because it wasn't yet a point of criticism during Bitcoin's early days. This is modern advocacy language projected backward.",
+    "categories": ["mining", "economics"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "qf-009",
+    "text": "The genesis block's message was my way of protesting the corrupt banking system. Bitcoin is, at its core, a political project.",
+    "fakeAuthor": "Crypto Journalist",
+    "whyFake": "Satoshi never explicitly stated Bitcoin was a 'political project' or characterized the genesis block message as a 'protest.' Satoshi let the technology speak for itself and avoided political framing. The genesis block message served a dual purpose: proof of date and subtle commentary.",
+    "categories": ["philosophy", "economics"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "qf-010",
+    "text": "I've been following the altcoin development closely. While some have interesting ideas, none have addressed the fundamental problem of trustless consensus as elegantly as Bitcoin.",
+    "fakeAuthor": "Unknown Impersonator",
+    "whyFake": "Satoshi disappeared in 2011 before the altcoin explosion. The term 'altcoin' wasn't even widely used during Satoshi's active period. This reads like someone trying to validate Bitcoin maximalism by putting words in Satoshi's mouth.",
+    "categories": ["technology", "philosophy"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "qf-011",
+    "text": "The 10-minute block time was chosen as an optimal balance between transaction speed and network propagation delay across global nodes.",
+    "fakeAuthor": "Unknown Bitcoiner",
+    "whyFake": "While this explanation is the widely accepted reasoning, Satoshi never explicitly stated why 10 minutes was chosen. Like the 21 million cap, Satoshi kept certain design rationales private. The overly precise explanation is community inference, not a Satoshi quote.",
+    "categories": ["technology"],
+    "difficulty": "expert"
+  },
+  {
+    "id": "qf-012",
+    "text": "I left the project because I felt it had grown beyond my ability to control. It needed to belong to the community, not to one person.",
+    "fakeAuthor": "Unknown Impersonator",
+    "whyFake": "Satoshi never publicly explained why they left. The real final communications were brief and practical. This quote projects a noble narrative onto Satoshi's departure, but the actual reason remains unknown. Satoshi's last known emails were matter-of-fact, not philosophical.",
+    "categories": ["philosophy"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "qf-013",
+    "text": "Privacy is a fundamental human right, and Bitcoin was designed specifically to protect financial privacy from government surveillance.",
+    "fakeAuthor": "Edward Snowden",
+    "whyFake": "Satoshi was honest about Bitcoin's privacy limitations, recommending Tor for those serious about privacy. Calling Bitcoin a tool 'designed specifically' for privacy overstate its privacy properties. Satoshi acknowledged the pseudonymous nature was imperfect.",
+    "categories": ["privacy", "philosophy"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "qf-014",
+    "text": "The blockchain is the real innovation, not bitcoin the currency. The technology can be applied to supply chains, voting, identity, and countless other domains.",
+    "fakeAuthor": "Blythe Masters",
+    "whyFake": "This 'blockchain not Bitcoin' narrative emerged around 2015 from enterprise technology companies. Satoshi never separated the blockchain from Bitcoin's monetary function — they are inseparable by design. Satoshi would not have reduced Bitcoin to just a database technology.",
+    "categories": ["technology", "philosophy"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "qf-015",
+    "text": "With enough nodes running the software, Bitcoin becomes mathematically impossible to shut down. We have achieved true digital sovereignty.",
+    "fakeAuthor": "Crypto Influencer",
+    "whyFake": "The phrase 'digital sovereignty' didn't exist in Satoshi's vocabulary. While the sentiment about decentralization is correct, Satoshi never used triumphant language like 'we have achieved.' Satoshi was forward-looking and cautious, not celebratory.",
+    "categories": ["philosophy", "technology"],
+    "difficulty": "intermediate"
+  }
+]
